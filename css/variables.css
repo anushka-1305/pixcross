@@ -1,0 +1,41 @@
+:root {
+    /* Color Palette */
+    --primary-color: #4F46E5; /* Indigo */
+    --secondary-color: #10B981; /* Emerald */
+    --accent-color: #F59E0B; /* Amber */
+    
+    /* Background & Text Colors */
+    --bg-color: #181817; /* Slate 900 for modern dark mode by default */
+    --text-color: #F8FAFC; /* Slate 50 */
+    --text-muted: #94A3B8; /* Slate 400 */
+    --surface-color: #242423; /* Slate 800 */
+    
+    /* Typography */
+    --font-primary: 'Inter', sans-serif;
+    --font-heading: 'Outfit', sans-serif;
+    
+    /* Spacing & Layout */
+    --container-width: 1200px;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 2rem;
+    --spacing-xl: 4rem;
+    
+    /* Borders & Shadows */
+    --border-radius: 8px;
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-glow: 0 0 15px rgba(79, 70, 229, 0.5);
+    
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+}
+
+/* Light Theme Overrides */
+html.light-theme {
+    --bg-color: #FFFFFF; 
+    --text-color: #181817; 
+    --text-muted: #475569; 
+    --surface-color: #E2E8F0; 
+}

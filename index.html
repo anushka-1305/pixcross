@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Agency</title>
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+
+    <!-- Intro Reveal Mask -->
+    <div class="x-mask" id="xMask">
+        <div class="x-shape">X</div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo">PIXCROSS<span>.</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#contact" class="btn btn-primary">Contact Us</a></li>
+                    <li><button class="btn-icon theme-toggle" aria-label="Toggle Theme">☀️</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="hero-wrapper">
+            <!-- Hero Section -->
+            <section id="home" class="hero">
+                <div class="animated-bg"></div>
+                <div class="container hero-container">
+                    <div class="hero-content">
+                        <h1 class="linear-wipe">Crafting Pixels. <br /> Building Brands.</h1>
+                        <p class="hero-subtitle">We design websites, brand identities, and digital creatives that help your business stand out.</p>
+                        <div class="hero-actions">
+                            <a href="#services" class="btn btn-primary rounded-full">Get Started</a>
+                            <a href="#work" class="btn btn-secondary rounded-full">View Portfolio</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="container services-container">
+                <h2 class="services-title linear-wipe">Our Services</h2>
+
+                <div class="services-grid">
+                    <!-- Service Card 1 -->
+                    <div class="service-card">
+                        <h3>Website UI Design</h3>
+                        <p>High-quality designs tailored to your brand and audience.</p>
+                    </div>
+
+                    <!-- Service Card 2 -->
+                    <div class="service-card">
+                        <h3>Logo & Brand Identity</h3>
+                        <p>High-quality designs tailored to your brand and audience.</p>
+                    </div>
+
+                    <!-- Service Card 3 -->
+                    <div class="service-card">
+                        <h3>Social Media Creatives</h3>
+                        <p>High-quality designs tailored to your brand and audience.</p>
+                    </div>
+
+                    <!-- Service Card 4 -->
+                    <div class="service-card">
+                        <h3>Posters & Flyers</h3>
+                        <p>High-quality designs tailored to your brand and audience.</p>
+                    </div>
+
+                    <!-- Service Card 5 -->
+                    <div class="service-card">
+                        <h3>Packaging Design</h3>
+                        <p>High-quality designs tailored to your brand and audience.</p>
+                    </div>
+
+                    <!-- Service Card 6 -->
+                    <div class="service-card">
+                        <h3>And Many More</h3>
+                        <p>No boundaries for creativity.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Infinite 3D Carousel Section -->
+        <section id="work" class="carousel-section">
+            <h2 class="services-title linear-wipe" style="margin-bottom: 2rem; position: relative; z-index: 10;">Featured Work</h2>
+            <div class="ring-container">
+                <div class="ring-carousel">
+                    <div class="ring-carousel__face"><span>This is something</span></div>
+                    <div class="ring-carousel__face"><span>Very special</span></div>
+                    <div class="ring-carousel__face"><span>Special is the key</span></div>
+                    <div class="ring-carousel__face"><span>For you</span></div>
+                    <div class="ring-carousel__face"><span>Just give it</span></div>
+                    <div class="ring-carousel__face"><span>A try</span></div>
+                    <div class="ring-carousel__face"><span>And see</span></div>
+                    <div class="ring-carousel__face"><span>How IT Works</span></div>
+                    <div class="ring-carousel__face"><span>Woow</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- What We Made (Scatter Section) -->
+        <section class="made-section">
+            <!-- Background Text -->
+            <div class="made-bg">
+                <h2 class="small">What we</h2>
+                <h1 class="big">MADE</h1>
+            </div>
+
+            <!-- Cards -->
+            <div class="cards-container" id="cardsContainer">
+                <!-- TEXT CARDS -->
+                <div class="card text-card">Brand Identity</div>
+                <div class="card text-card">UI/UX Design</div>
+                <div class="card text-card">Packaging</div>
+                <div class="card text-card">Social Media</div>
+
+                <!-- IMAGE CARDS -->
+                <div class="card image-card"><img src="https://images.unsplash.com/photo-1542744094-24638eff58bb?auto=format&fit=crop&w=800&q=80" alt="Work 1" /></div>
+                <div class="card image-card"><img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=800&q=80" alt="Work 2" /></div>
+                <div class="card image-card"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80" alt="Work 3" /></div>
+                <div class="card image-card"><img src="https://images.unsplash.com/photo-1626285861696-9f0bf5a49c6d?auto=format&fit=crop&w=800&q=80" alt="Work 4" /></div>
+            </div>
+
+            <!-- Scatter Button -->
+            <button class="scatter-btn" id="scatterBtn">Scatter</button>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <!-- Heading -->
+            <div class="testimonials-header">
+                <p class="tag">Our Testimonials</p>
+                <h2>Designs that speak. Results that stay.</h2>
+            </div>
+            
+            <!-- SCROLL LAYERS -->
+            <div class="testimonial-wrapper">
+                <!-- TOP ROW -->
+                <div class="testimonial-row row-top">
+                    <!-- Original -->
+                    <div class="testimonial-card">Touch feels natural — almost like the design reads your mind.<br><span>— Elena Rossi</span></div>
+                    <div class="testimonial-card">Clean, modern, and exactly what we needed.<br><span>— Rahul Mehta</span></div>
+                    <div class="testimonial-card">The branding elevated our entire presence.<br><span>— Sarah Kim</span></div>
+                    <div class="testimonial-card">Every detail felt intentional.<br><span>— Arjun Nair</span></div>
+                    <div class="testimonial-card">Their approach to UI is completely fresh.<br><span>— Maria Gonzalez</span></div>
+                    <div class="testimonial-card">We saw our conversions double instantly.<br><span>— Wei Chen</span></div>
+                    <div class="testimonial-card">An absolute pleasure to collaborate with.<br><span>— James O'Connor</span></div>
+                    <!-- Clones Block 1 -->
+                    <div class="testimonial-card">Touch feels natural — almost like the design reads your mind.<br><span>— Elena Rossi</span></div>
+                    <div class="testimonial-card">Clean, modern, and exactly what we needed.<br><span>— Rahul Mehta</span></div>
+                    <div class="testimonial-card">The branding elevated our entire presence.<br><span>— Sarah Kim</span></div>
+                    <div class="testimonial-card">Every detail felt intentional.<br><span>— Arjun Nair</span></div>
+                    <div class="testimonial-card">Their approach to UI is completely fresh.<br><span>— Maria Gonzalez</span></div>
+                    <div class="testimonial-card">We saw our conversions double instantly.<br><span>— Wei Chen</span></div>
+                    <div class="testimonial-card">An absolute pleasure to collaborate with.<br><span>— James O'Connor</span></div>
+                    <!-- Clones Block 2 -->
+                    <div class="testimonial-card">Touch feels natural — almost like the design reads your mind.<br><span>— Elena Rossi</span></div>
+                    <div class="testimonial-card">Clean, modern, and exactly what we needed.<br><span>— Rahul Mehta</span></div>
+                    <div class="testimonial-card">The branding elevated our entire presence.<br><span>— Sarah Kim</span></div>
+                    <div class="testimonial-card">Every detail felt intentional.<br><span>— Arjun Nair</span></div>
+                    <div class="testimonial-card">Their approach to UI is completely fresh.<br><span>— Maria Gonzalez</span></div>
+                    <div class="testimonial-card">We saw our conversions double instantly.<br><span>— Wei Chen</span></div>
+                    <div class="testimonial-card">An absolute pleasure to collaborate with.<br><span>— James O'Connor</span></div>
+                    <!-- Clones Block 3 -->
+                    <div class="testimonial-card">Touch feels natural — almost like the design reads your mind.<br><span>— Elena Rossi</span></div>
+                    <div class="testimonial-card">Clean, modern, and exactly what we needed.<br><span>— Rahul Mehta</span></div>
+                    <div class="testimonial-card">The branding elevated our entire presence.<br><span>— Sarah Kim</span></div>
+                    <div class="testimonial-card">Every detail felt intentional.<br><span>— Arjun Nair</span></div>
+                    <div class="testimonial-card">Their approach to UI is completely fresh.<br><span>— Maria Gonzalez</span></div>
+                    <div class="testimonial-card">We saw our conversions double instantly.<br><span>— Wei Chen</span></div>
+                    <div class="testimonial-card">An absolute pleasure to collaborate with.<br><span>— James O'Connor</span></div>
+                </div>
+            
+                <!-- BOTTOM ROW -->
+                <div class="testimonial-row row-bottom">
+                    <!-- Original -->
+                    <div class="testimonial-card">It just works beautifully across everything.<br><span>— Daniel Krüger</span></div>
+                    <div class="testimonial-card">We saw instant engagement improvement.<br><span>— Priya Shah</span></div>
+                    <div class="testimonial-card">Minimal yet powerful design language.<br><span>— Ayaan Khan</span></div>
+                    <div class="testimonial-card">They truly understand branding.<br><span>— Maya Jensen</span></div>
+                    <div class="testimonial-card">It just works beautifully across everything.<br><span>— Daniel Krüger</span></div>
+                    <div class="testimonial-card">We saw instant engagement improvement.<br><span>— Priya Shah</span></div>
+                    <!-- Clones Block 1 -->
+                    <div class="testimonial-card">It just works beautifully across everything.<br><span>— Daniel Krüger</span></div>
+                    <div class="testimonial-card">We saw instant engagement improvement.<br><span>— Priya Shah</span></div>
+                    <div class="testimonial-card">Minimal yet powerful design language.<br><span>— Ayaan Khan</span></div>
+                    <div class="testimonial-card">They truly understand branding.<br><span>— Maya Jensen</span></div>
+                    <div class="testimonial-card">It just works beautifully across everything.<br><span>— Daniel Krüger</span></div>
+                    <div class="testimonial-card">We saw instant engagement improvement.<br><span>— Priya Shah</span></div>
+                    <!-- Clones Block 2 -->
+                    <div class="testimonial-card">It just works beautifully across everything.<br><span>— Daniel Krüger</span></div>
+                    <div class="testimonial-card">We saw instant engagement improvement.<br><span>— Priya Shah</span></div>
+                    <div class="testimonial-card">Minimal yet powerful design language.<br><span>— Ayaan Khan</span></div>
+                    <div class="testimonial-card">They truly understand branding.<br><span>— Maya Jensen</span></div>
+                    <div class="testimonial-card">It just works beautifully across everything.<br><span>— Daniel Krüger</span></div>
+                    <div class="testimonial-card">We saw instant engagement improvement.<br><span>— Priya Shah</span></div>
+                    <!-- Clones Block 3 -->
+                    <div class="testimonial-card">It just works beautifully across everything.<br><span>— Daniel Krüger</span></div>
+                    <div class="testimonial-card">We saw instant engagement improvement.<br><span>— Priya Shah</span></div>
+                    <div class="testimonial-card">Minimal yet powerful design language.<br><span>— Ayaan Khan</span></div>
+                    <div class="testimonial-card">They truly understand branding.<br><span>— Maya Jensen</span></div>
+                    <div class="testimonial-card">It just works beautifully across everything.<br><span>— Daniel Krüger</span></div>
+                    <div class="testimonial-card">We saw instant engagement improvement.<br><span>— Priya Shah</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Gallery Section -->
+        <section class="gallery-3d">
+            <h2 class="gallery-title linear-wipe">OUR GALLERY</h2>
+            <div class="gallery-tunnel">
+                <video class="tunnel-video left-side" src="https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4" autoplay loop muted playsinline style="--index: 1; --random-x: 2vw;"></video>
+                <video class="tunnel-video right-side" src="https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4" autoplay loop muted playsinline style="--index: 2; --random-x: -3vw;"></video>
+                <video class="tunnel-video left-side" src="https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4" autoplay loop muted playsinline style="--index: 3; --random-x: -1vw;"></video>
+                <video class="tunnel-video right-side" src="https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4" autoplay loop muted playsinline style="--index: 4; --random-x: 4vw;"></video>
+                <video class="tunnel-video left-side" src="https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4" autoplay loop muted playsinline style="--index: 5; --random-x: 5vw;"></video>
+                <video class="tunnel-video right-side" src="https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4" autoplay loop muted playsinline style="--index: 6; --random-x: -4vw;"></video>
+                <video class="tunnel-video left-side" src="https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4" autoplay loop muted playsinline style="--index: 7; --random-x: 1vw;"></video>
+                <video class="tunnel-video right-side" src="https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4" autoplay loop muted playsinline style="--index: 8; --random-x: -2vw;"></video>
+                <video class="tunnel-video left-side" src="https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4" autoplay loop muted playsinline style="--index: 9; --random-x: -4vw;"></video>
+                <video class="tunnel-video right-side" src="https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4" autoplay loop muted playsinline style="--index: 10; --random-x: 2vw;"></video>
+            </div>
+        </section>
+
+        <!-- Big CTA Section -->
+        <section class="cta-section">
+            <div class="container cta-container">
+                <h2 class="cta-title">Let’s Build Your Brand</h2>
+                <p class="cta-subtitle">Ready to elevate your business with stunning design?</p>
+                <a href="#contact" class="btn btn-primary rounded-full mt-8">Start Your Project</a>
+            </div>
+        </section>
+
+        <!-- Sections will be added here step by step -->
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Pixcross Agency. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- GSAP for Animations (Alternative to Framer Motion in Vanilla) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
